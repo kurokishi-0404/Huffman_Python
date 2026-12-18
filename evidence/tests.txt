@@ -1,0 +1,25 @@
+PASS singleton (k=1)
+PASS two maximum counts (k=2)
+PASS equal power of two (k=4)
+PASS equal non-power of two (k=3)
+PASS telemetry (k=4)
+PASS skew (k=4)
+PASS classic six (k=6)
+PASS 4096 equal IDs (k=4096)
+PASS 4096 at max count (k=4096)
+PASS Fibonacci deep tree (k=44)
+PASS unordered rows, ties, IDs 0 and 65535
+PASS 100 seeded histograms checked against all-pairs optimum
+PASS rejected empty
+PASS rejected zero
+PASS rejected negative
+PASS rejected decimal
+PASS rejected duplicate
+PASS rejected missing count
+PASS rejected extra token
+PASS rejected ID beyond max
+PASS rejected negative ID
+PASS rejected count beyond max
+PASS rejected bad ID
+PASS rejected over 4096 rows
+ALL CHECKS PASSED

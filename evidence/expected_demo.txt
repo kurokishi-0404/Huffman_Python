@@ -1,0 +1,15 @@
+id frequency code bits_contributed
+0 60 1 60
+1 20 00 40
+2 10 010 30
+3 10 011 30
+events 100
+fixed_width 2
+huffman_bits 160
+fixed_bits 200
+huffman_bytes 41
+fixed_bytes 45
+average_bits 1.6
+fixed_over_huffman_payload 1.25
+fixed_over_huffman_archive 1.0976
+validation PASS
